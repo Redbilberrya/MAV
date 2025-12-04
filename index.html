@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мур-Мур-МАВ!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1> Мур, мур, мур? </h1>
+        <p class="instruction">Тыкни на слово <em>«Мур»</em> три раза</p>
+
+        <!-- Блок с интерактивным словом -->
+        <div class="word-container">
+            <div id="clickableWord" class="word">Мур</div>
+        </div>
+
+        <!-- Блок с лапкой -->
+        <div class="paw-container">
+            <div class="paw-outline">
+                <!-- Внутренняя часть лапки, которая будет заполняться -->
+                <div class="paw-fill" id="pawFill"></div>
+            </div>
+            <div class="counter">Нажатий: <span id="counter">0</span>/3</div>
+        </div>
+
+        <!-- Сообщение, которое появится в конце -->
+        <div id="finalMessage" class="final-message"></div>
+    </div>
+
+    <!-- Подключение файла со скриптом -->
+    <script src="script.js"></script>
+</body>
+</html>
